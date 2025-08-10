@@ -89,4 +89,43 @@ public class AccountDetailsPageStep {
     @Then("the user logged out of LinkedIn.com")
     public void theUserLoggedOutOfLinkedInCom() {
     }
+
+    @And("the user update profile on indeed.com")
+    public void theUserUpdateProfileOnIndeedCom() {
+        
+    }
+
+    @Then("the user logged out of indeed.com")
+    public void theUserLoggedOutOfIndeedCom() {
+        
+    }
+
+    @And("the user update profile on dice.com")
+    public void theUserUpdateProfileOnDiceCom() {
+        
+    }
+
+    @And("the user update profile on topal.com")
+    public void theUserUpdateProfileOnTopalCom() {
+        
+    }
+
+    @And("the user update profile on arc.dev")
+    public void theUserUpdateProfileOnArcDev() {
+        
+    }
+
+    @Then("the user logged out of dice.com")
+    public void theUserLoggedOutOfDiceCom() {
+        
+    }
+
+    @Then("the user logged out of topal.com")
+    public void theUserLoggedOutOfTopalCom() {
+        
+    }
+
+    @Then("the user logged out of arc.dev")
+    public void theUserLoggedOutOfArcDev() {
+    }
 }
